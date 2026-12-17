@@ -1,0 +1,5 @@
+# From kde-plasma migration 100. One plugin per line (antidote format). Edit freely.
+zsh-users/zsh-completions path:src kind:fpath
+zsh-users/zsh-autosuggestions
+catppuccin/zsh-syntax-highlighting path:themes/catppuccin_mocha-zsh-syntax-highlighting.zsh kind:zsh
+zsh-users/zsh-syntax-highlighting

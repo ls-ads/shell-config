@@ -1,0 +1,5 @@
+# Generated shell caches & history
+.zsh_plugins.zsh
+.zsh_history
+.zcompdump*
+init.ps1

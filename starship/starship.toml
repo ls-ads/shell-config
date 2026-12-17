@@ -1,0 +1,98 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+# Clean Catppuccin Mocha prompt: coloured text only, no background bars or powerline arrows.
+# Restrained on purpose: a purple family (mauve + lavender), ONE warm accent (peach) for git changes,
+# and muted grey for everything secondary. Retune the whole look by editing the four ROLES at the bottom.
+# Glyphs are Nerd Font code points written as TOML \u escapes (Ghostty uses IosevkaTerm Nerd Font Mono).
+
+palette = 'catppuccin_mocha'
+add_newline = false
+scan_timeout = 200
+
+format = """
+$directory$git_branch$git_status$c$rust$golang$nodejs$python$cmd_duration
+$character"""
+
+[directory]
+style = "bold accent"
+truncation_length = 3
+truncation_symbol = "\u2026/"
+read_only = " \uF023"
+read_only_style = "muted"
+
+[git_branch]
+symbol = "\uE0A0 "
+style = "secondary"
+format = "[$symbol$branch(:$remote_branch)]($style) "
+
+[git_status]
+style = "warn"
+format = '([$all_status$ahead_behind]($style) )'
+
+[python]
+symbol = "\uE73C "
+style = "muted"
+format = '[(${symbol}${version} )]($style)'
+
+[nodejs]
+symbol = "\uE718 "
+style = "muted"
+format = '[(${symbol}${version} )]($style)'
+
+[golang]
+symbol = "\uE627 "
+style = "muted"
+format = '[(${symbol}${version} )]($style)'
+
+[rust]
+symbol = "\uE7A8 "
+style = "muted"
+format = '[(${symbol}${version} )]($style)'
+
+[c]
+symbol = "\uE61E "
+style = "muted"
+format = '[(${symbol}${version} )]($style)'
+
+[cmd_duration]
+min_time = 2000
+style = "muted"
+format = "[took $duration]($style) "
+
+[character]
+success_symbol = "[\u276F](bold accent)"
+error_symbol = "[\u276F](bold red)"
+vimcmd_symbol = "[\u276E](bold secondary)"
+
+[palettes.catppuccin_mocha]
+# --- ROLES (edit these four to recolour the prompt) ---
+accent    = "#cba6f7"  # mauve     : directory, prompt character
+secondary = "#b4befe"  # lavender  : git branch
+warn      = "#fab387"  # peach     : git changes (? ! + ...)
+muted     = "#7f849c"  # overlay1  : language versions, duration, lock icon
+# --- Catppuccin Mocha palette ---
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+base = "#1e1e2e"
+mantle = "#181825"
+crust = "#11111b"
